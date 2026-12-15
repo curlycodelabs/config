@@ -1,5 +1,5 @@
 {
-  "name": "@miskoune/config",
+  "name": "@curlycode/config",
   "version": "2.0.1",
   "description": "Reusable ESLint and Prettier configuration for TypeScript and React projects.",
   "type": "module",
@@ -28,7 +28,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/miskoune/config.git"
+    "url": "git+https://github.com/curlycodelabs/config.git"
   },
   "engines": {
     "node": ">=26"
