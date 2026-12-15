@@ -1,6 +1,6 @@
 {
   "name": "@curlycode/config",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Reusable ESLint and Prettier configuration for TypeScript and React projects.",
   "type": "module",
   "main": "./dist/index.js",
